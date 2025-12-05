@@ -1,0 +1,72 @@
+/* HEADER */
+@use '../base/variables';
+@use 'sass:map';
+@use '../utilities/maps' as mapa;
+@use '../utilities/extend';
+@use '../utilities/mixin';
+
+header {
+    //background-color: rgb(4, 4, 4);
+    //con variables
+    //background-color: variables.$color-primario;
+    @include mixin.flex-center(flex,column,center,flex-end);
+    background-color: map.get(mapa.$colores,color-primario);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+
+    nav {
+        @extend %flex-center;
+        
+        // lo comento para hacer el extend de arriba.
+        // display: flex;
+        // align-items: center;
+
+        ul {
+            //@extend %flex-center;
+            @extend .flex-center2;
+            //lo comento para poder hacer el ej de
+            // extend
+            //display: flex;
+            column-gap: 10px;
+            list-style: none;
+
+            li.submenu {
+                position: relative;
+
+                &:hover ul {
+                    display: block;
+                }
+
+                ul {
+                    display: none;
+                    padding: 10px;
+                    background-color: variables.$color-secundario;
+                    position: absolute;
+                    border-radius: 2px;
+                    box-shadow: 0 0 10px white;
+
+                    li {
+                        padding: 5px 0;
+                    }
+                }
+            }
+
+            li {
+                a {
+                    text-decoration: none;
+                    color: rgb(251, 251, 251);
+                }
+
+            }
+        }
+    }
+}
+
+
+.navbar-toggler-icon {
+    background-image: url("../img/icons8-hamburguesa-100.png");
+}
+
+/* FIN HEADER */

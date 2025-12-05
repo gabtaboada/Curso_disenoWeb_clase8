@@ -1,0 +1,12 @@
+//  @mixin flex-center{
+//      display: flex;
+//      justify-content: center;
+//      align-items: center;
+//  }
+@mixin flex-center($a, $b, $c, $d) {
+    display: $a;
+    flex-direction: $b;
+    justify-content: $c;
+    align-items: $d;
+
+}

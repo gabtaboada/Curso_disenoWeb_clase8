@@ -1,0 +1,11 @@
+%flex-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* prueba mia para probar extender, diferencias.*/
+.flex-center2{
+    display: grid;
+    justify-content: left;
+    align-items: end;
+}

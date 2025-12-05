@@ -1,0 +1,191 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+i {
+  color: white;
+  font-size: 30px;
+}
+
+i.flecha {
+  font-size: 8px;
+}
+
+.hamburguesa {
+  display: none;
+}
+
+/* HEADER */
+header nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* prueba mia para probar extender, diferencias.*/
+.flex-center2, header nav ul {
+  display: grid;
+  justify-content: left;
+  align-items: end;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  background-color: #000000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+header nav ul {
+  column-gap: 10px;
+  list-style: none;
+}
+header nav ul li.submenu {
+  position: relative;
+}
+header nav ul li.submenu:hover ul {
+  display: block;
+}
+header nav ul li.submenu ul {
+  display: none;
+  padding: 10px;
+  background-color: rgb(89, 88, 88);
+  position: absolute;
+  border-radius: 2px;
+  box-shadow: 0 0 10px white;
+}
+header nav ul li.submenu ul li {
+  padding: 5px 0;
+}
+header nav ul li a {
+  text-decoration: none;
+  color: rgb(251, 251, 251);
+}
+
+.navbar-toggler-icon {
+  background-image: url("../img/icons8-hamburguesa-100.png");
+}
+
+/* FIN HEADER */
+/* SECTION MAIN */
+main .grilla {
+  display: grid;
+  grid-template-columns: repeat(3, 250px);
+  grid-template-rows: repeat(2, 165px);
+  height: 100vh;
+  gap: 10px;
+  justify-content: center;
+  align-content: center;
+}
+main .grilla div {
+  position: relative;
+}
+main .grilla div:hover::after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  position: absolute;
+  background-color: rgba(21, 19, 19, 0.823);
+}
+main .grilla div img {
+  width: 100%;
+  object-fit: cover;
+  height: 100%;
+}
+main .grilla div p {
+  width: 70%;
+  position: absolute;
+  top: calc(50% - 38px);
+  left: calc(50% - 87px);
+  color: white;
+  z-index: 2;
+  opacity: 0;
+}
+main .grilla div p:hover {
+  opacity: 1;
+  display: block;
+}
+
+.hijo6 {
+  align-self: center;
+  justify-self: center;
+}
+
+section a:link {
+  color: red;
+}
+section a:visited {
+  color: green;
+}
+section a:hover {
+  color: blueviolet;
+}
+section a:active {
+  color: blue;
+}
+section button:active {
+  background-color: blue;
+  color: white;
+}
+section form label::after {
+  content: "*";
+  color: red;
+}
+section form input:focus {
+  background-color: rgb(157, 143, 125);
+}
+
+/*
+
+
+
+/*  Los comento para el ejemplo de bootstrap
+section p::before{
+    content:"antes";
+    color: red;
+}
+section p::after{
+    content:"despues";
+    color: green;
+} */
+/* FIN SECTION MAIN */
+/*tablet 768 a 991px*/
+@media (max-width: 991px) {
+  .hamburguesa {
+    display: block;
+  }
+  .menu {
+    display: none;
+  }
+  main .grilla {
+    grid-template-columns: repeat(2, 250px);
+    grid-template-rows: repeat(3, 165px);
+  }
+}
+/* 360 a 480pxmobile */
+@media (max-width: 480px) {
+  /* margin-inline-start: ;  */
+  main .grilla {
+    overflow: auto; /* REVISAR ESTO*/
+    grid-template-columns: repeat(1, 250px);
+    grid-template-rows: repeat(6, 165px);
+  }
+}
+/* mobile first*/
+/*tablet */
+/*escritorio */
+
+/*# sourceMappingURL=style.css.map */

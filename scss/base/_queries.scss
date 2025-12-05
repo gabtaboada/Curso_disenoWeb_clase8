@@ -1,0 +1,33 @@
+/*tablet 768 a 991px*/
+@media (max-width: 991px){
+    .hamburguesa{
+        display: block;
+    }
+    
+    .menu{
+        display: none;
+    }
+    main .grilla{
+    grid-template-columns: repeat(2,250px); 
+    grid-template-rows: repeat(3,165px);
+    }
+}
+/* 360 a 480pxmobile */
+@media (max-width:480px){
+    /* margin-inline-start: ;  */
+        main .grilla{
+        overflow: auto;/* REVISAR ESTO*/
+        grid-template-columns: repeat(1,250px); 
+        grid-template-rows: repeat(6,165px);
+        }    
+}
+
+/* mobile first*/
+/*tablet */
+@media (min-width:576px){
+    
+}
+/*escritorio */
+@media (min-width:1180px){
+    
+}
