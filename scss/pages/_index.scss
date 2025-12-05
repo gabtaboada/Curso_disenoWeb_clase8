@@ -1,0 +1,131 @@
+@use '../utilities/mixin';
+
+.animaciones{
+    //height: 100vh;
+    @include mixin.flex-center(flex,column,center,center);
+    .caja{
+        width: 150px;
+        height: 150px;
+        padding: 20px;
+        background: linear-gradient(orange,purple);
+        @include mixin.flex-center(flex,row,center,center);
+        transform:rotateZ(90deg);
+        transform:scale(1.5) ;
+        p{
+            color: white;
+        }       
+    }
+    .caja2{
+        margin-top: 100px;
+        width: 150px;
+        height: 150px;
+        padding: 20px;
+        background: linear-gradient(orange,purple);
+        @include mixin.flex-center(flex,column,center,center);
+        transform: translateX(100px);
+        //transform: translate(100px, 100px);//el primer valor corresponde al eje X y el segundo al ejeY
+        transition: transform 1.5s;
+        p{
+            color: white;
+        }       
+    }    
+    .caja3{
+        margin-top: 100px;
+        width: 150px;
+        height: 150px;
+        padding: 20px;
+        background: linear-gradient(orange,purple);
+        @include mixin.flex-center(flex,column,center,center);
+        transition: transform 1.5s;
+//        transition-timing-function:ease-in-out;
+        transition-timing-function:cubic-bezier(.04,.8,1,.61);
+        &:hover{
+            transform: scale(1.1);
+            
+        }
+        
+        p{
+            color: white;
+        }       
+    } 
+    .caja4{
+        margin: 100px 0;
+        width: 350px;
+        height: 150px;
+        padding: 20px;
+        //background-image: linear-gradient(orange,purple,blue,cyan,green);
+        background-image: linear-gradient(90deg,orange 25%,purple 75%);
+        @include mixin.flex-center(flex,column,center,center);
+        p{
+            color: white;
+        }       
+    } 
+    .caja6{
+        margin: 100px 0;
+        width: 350px;
+        height: 150px;
+        padding: 20px;
+        background-image: radial-gradient(orange ,purple);
+        @include mixin.flex-center(flex,column,center,center);
+        p{
+            color: white;
+        }       
+    }     
+    .caja5{
+        margin: 100px 0;
+        width: 150px;
+        height: 150px;
+        padding: 20px;
+        background: linear-gradient(orange,purple);
+        @include mixin.flex-center(flex,column,center,center);
+
+        
+        p{
+            color: white;
+        }       
+    } 
+    .cajaaos{
+        margin: 100px 0;
+        width: 150px;
+        height: 150px;
+        padding: 20px;
+        background: linear-gradient(orange,purple);
+        @include mixin.flex-center(flex,column,center,center);
+
+        
+        p{
+            color: white;
+        }       
+    }          
+    .memes{
+        width: 300px;
+        height: 300px;
+        border: 1px solid black;
+        animation-name: memes;
+        animation-duration: 1s;//cuanto va a durar la aninmacion, en este caso 1 segundo
+        animation-iteration-count: infinite;
+        border-radius: 50%;
+        animation-delay: 2s;
+    }
+    @keyframes memes{
+        0%{
+            background-image: url(../img/meme1.jpg);
+            transform: scale(1);
+            
+        }
+        25%{
+            background-image: url(../img/meme2.jpg);
+        }
+        50%{
+            background-image: url(../img/meme3.jpg);
+            transform: scale(1.2);
+        }
+        75%{
+            background-image: url(../img/meme4.jpg);
+        }
+        100%{
+            background-image: url(../img/meme1.jpg);
+            transform: scale(1);
+        }
+    }           
+}

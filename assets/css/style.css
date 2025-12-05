@@ -90,6 +90,17 @@ main .grilla {
 }
 main .grilla div {
   position: relative;
+  overflow: hidden;
+}
+main .grilla div:hover {
+  cursor: pointer;
+}
+main .grilla div:hover img {
+  transform: scale(1.2);
+}
+main .grilla div:hover p {
+  opacity: 1;
+  transform: translateX(0);
 }
 main .grilla div:hover::after {
   content: "";
@@ -104,6 +115,7 @@ main .grilla div img {
   width: 100%;
   object-fit: cover;
   height: 100%;
+  transition: transform 0.5s;
 }
 main .grilla div p {
   width: 70%;
@@ -113,10 +125,18 @@ main .grilla div p {
   color: white;
   z-index: 2;
   opacity: 0;
+  transition: transform 0.5s;
+  transform: translateX(-200px);
+  /*
+  &:hover{
+      opacity: 1;
+      display: block;
+  } */
 }
-main .grilla div p:hover {
-  opacity: 1;
-  display: block;
+main .container .boton {
+  background-image: linear-gradient(to right, rgb(39, 167, 78), rgb(55, 243, 227));
+  color: white;
+  font-weight: 600;
 }
 
 .hijo6 {
@@ -187,5 +207,147 @@ section p::after{
 /* mobile first*/
 /*tablet */
 /*escritorio */
+.animaciones {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.animaciones .caja {
+  width: 150px;
+  height: 150px;
+  padding: 20px;
+  background: linear-gradient(orange, purple);
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  transform: rotateZ(90deg);
+  transform: scale(1.5);
+}
+.animaciones .caja p {
+  color: white;
+}
+.animaciones .caja2 {
+  margin-top: 100px;
+  width: 150px;
+  height: 150px;
+  padding: 20px;
+  background: linear-gradient(orange, purple);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transform: translateX(100px);
+  transition: transform 1.5s;
+}
+.animaciones .caja2 p {
+  color: white;
+}
+.animaciones .caja3 {
+  margin-top: 100px;
+  width: 150px;
+  height: 150px;
+  padding: 20px;
+  background: linear-gradient(orange, purple);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: transform 1.5s;
+  transition-timing-function: cubic-bezier(0.04, 0.8, 1, 0.61);
+}
+.animaciones .caja3:hover {
+  transform: scale(1.1);
+}
+.animaciones .caja3 p {
+  color: white;
+}
+.animaciones .caja4 {
+  margin: 100px 0;
+  width: 350px;
+  height: 150px;
+  padding: 20px;
+  background-image: linear-gradient(90deg, orange 25%, purple 75%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.animaciones .caja4 p {
+  color: white;
+}
+.animaciones .caja6 {
+  margin: 100px 0;
+  width: 350px;
+  height: 150px;
+  padding: 20px;
+  background-image: radial-gradient(orange, purple);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.animaciones .caja6 p {
+  color: white;
+}
+.animaciones .caja5 {
+  margin: 100px 0;
+  width: 150px;
+  height: 150px;
+  padding: 20px;
+  background: linear-gradient(orange, purple);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.animaciones .caja5 p {
+  color: white;
+}
+.animaciones .cajaaos {
+  margin: 100px 0;
+  width: 150px;
+  height: 150px;
+  padding: 20px;
+  background: linear-gradient(orange, purple);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.animaciones .cajaaos p {
+  color: white;
+}
+.animaciones .memes {
+  width: 300px;
+  height: 300px;
+  border: 1px solid black;
+  animation-name: memes;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  border-radius: 50%;
+  animation-delay: 2s;
+}
+@keyframes memes {
+  0% {
+    background-image: url(../img/meme1.jpg);
+    transform: scale(1);
+  }
+  25% {
+    background-image: url(../img/meme2.jpg);
+  }
+  50% {
+    background-image: url(../img/meme3.jpg);
+    transform: scale(1.2);
+  }
+  75% {
+    background-image: url(../img/meme4.jpg);
+  }
+  100% {
+    background-image: url(../img/meme1.jpg);
+    transform: scale(1);
+  }
+}
 
 /*# sourceMappingURL=style.css.map */

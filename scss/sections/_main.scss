@@ -11,7 +11,16 @@ main{
         div{
             //border: 1px solid black;
             position: relative;
+            overflow: hidden;
             &:hover{
+                cursor: pointer;
+                img{
+                    transform: scale(1.2);
+                }
+                p{
+                    opacity: 1; 
+                    transform: translateX(0);
+                }
                 &::after{
                     content: "";
                     width: 100%;
@@ -26,6 +35,7 @@ main{
                 width: 100%;
                 object-fit: cover;
                 height: 100%;
+                transition: transform .5s;
                 // width: 150px; 
                 // border: 1px solid black; 
             }            
@@ -37,15 +47,25 @@ main{
                 color: white;
                 z-index: 2;
                 opacity: 0;
+                transition: transform .5s;
+                transform: translateX(-200px);
+                /*
                 &:hover{
                     opacity: 1;
                     display: block;
-                }            
+                } */           
 
             }
         }
 
     }    
+    .container{
+        .boton{
+            background-image: linear-gradient(to right, rgb(39, 167, 78) , rgb(55, 243, 227));
+            color: white;
+            font-weight: 600;
+        }
+    }
 }
 .hijo6{
     align-self: center;
